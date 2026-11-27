@@ -15,7 +15,8 @@
      "credit": "케임브리지 사전 제공",
      "src": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/"
     }
-   ]
+   ],
+   "dl_title": "케임브리지 사전 올해의 단어 human"
   },
   {
    "name": "장강명 『근미래의 풍경』 (해냄, 2026)",
@@ -30,7 +31,8 @@
      "credit": "해냄 제공",
      "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=404735685"
     }
-   ]
+   ],
+   "dl_title": "근미래의 풍경"
   },
   {
    "name": "가즈오 이시구로 『클라라와 태양』 (민음사)",
@@ -48,9 +50,11 @@
     {
      "url": "https://i.ytimg.com/vi/wixzainceAE/maxresdefault.jpg",
      "credit": "소니 픽처스 공식 예고편 캡처",
-     "src": "https://www.youtube.com/watch?v=wixzainceAE"
+     "src": "https://www.youtube.com/watch?v=wixzainceAE",
+     "title": "클라라와 태양 영화 예고편"
     }
-   ]
+   ],
+   "dl_title": "클라라와 태양"
   },
   {
    "name": "천선란 『천 개의 파랑』 (허블, 2020)",
@@ -65,7 +69,8 @@
      "credit": "허블 제공",
      "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=248956900"
     }
-   ]
+   ],
+   "dl_title": "천 개의 파랑"
   },
   {
    "name": "테드 창 「소프트웨어 객체의 생애 주기」 『숨』 수록 (엘리, 2019)",
@@ -80,7 +85,8 @@
      "credit": "엘리 제공",
      "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=191025997"
     }
-   ]
+   ],
+   "dl_title": "숨"
   },
   {
    "name": "이언 매큐언 『나 같은 기계들』 (문학동네, 2023)",
@@ -95,7 +101,8 @@
      "credit": "문학동네 제공",
      "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=322487544"
     }
-   ]
+   ],
+   "dl_title": "나 같은 기계들"
   },
   {
    "name": "김상원 『아무도 읽지 않습니다』 (황금가지, 2026)",
@@ -110,7 +117,8 @@
      "credit": "황금가지 제공",
      "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=389421409"
     }
-   ]
+   ],
+   "dl_title": "아무도 읽지 않습니다"
   },
   {
    "name": "박지선 『루미너스』 (황금가지, 2026)",
@@ -125,7 +133,8 @@
      "credit": "황금가지 제공",
      "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=395354762"
     }
-   ]
+   ],
+   "dl_title": "루미너스"
   },
   {
    "name": "예소연·유선혜 『출력되는 마음』 (허블, 2026)",
@@ -140,7 +149,8 @@
      "credit": "허블 제공",
      "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=398731585"
     }
-   ]
+   ],
+   "dl_title": "출력되는 마음"
   }
  ]
 }

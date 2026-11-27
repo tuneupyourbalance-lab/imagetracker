@@ -547,6 +547,9 @@ def scrape_manual(spot, slug):
         # (2026-11-17 words-2026: "출처를 이미지 저장 제목으로" 요청).
         item_credit = entry.get("credit") if isinstance(entry, dict) else None
         src_page    = entry.get("src") if isinstance(entry, dict) else None
+        # 작품/제품 제목 → 다운로드 파일명 "{제목}-{출처}" (2026-11-27 human-novels 요청).
+        # 이미지별 "title" > spot의 "dl_title" 순.
+        item_title  = (entry.get("title") if isinstance(entry, dict) else None) or spot.get("dl_title")
         url         = entry["url"] if isinstance(entry, dict) else entry
         # Scene7류 다이나믹 이미지 CDN(예: L'Artisan Parfumeur)은 URL에 파일 확장자가
         # 아예 없어서(경로만 있음), 무작정 마지막 "."로 rsplit하면 도메인의 ".com"에
@@ -567,7 +570,8 @@ def scrape_manual(spot, slug):
             r.raise_for_status()
             fname.write_bytes(r.content)
             saved.append({"path": str(fname), "src_url": src_page or url,
-                          "credit": item_credit, "idx": i + 1})
+                          "credit": item_credit, "idx": i + 1,
+                          "title": item_title})
             print(f"    저장: {fname.name}")
         except Exception as e:
             print(f"    다운로드 실패 [{i}]: {e}")
@@ -891,8 +895,12 @@ def card_manual(item, spot, slug):
     web_path = f"/ref/images/{slug}/{dir_name}/{fname}"
     credit   = item.get("credit") or spot.get("credit", "업체 제공")
     # 이미지별 credit이 있으면 다운로드 파일명 = "출처_스팟_번호"
-    dl_name  = (f"{item['credit']}_{dir_name}_{item.get('idx', 0):02d}"
-                if item.get("credit") else f"{dir_name}_{fname}")
+    if item.get("title"):
+        dl_name = f"{item['title']}-{credit}"
+    elif item.get("credit"):
+        dl_name = f"{item['credit']}_{dir_name}_{item.get('idx', 0):02d}"
+    else:
+        dl_name = f"{dir_name}_{fname}"
     return f"""<div class="card manual-card">
   <div class="img-wrap">
     <img src="{web_path}" loading="lazy" onerror="this.closest('.card').style.display='none'">
