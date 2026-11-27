@@ -1,0 +1,146 @@
+{
+ "slug": "human-novels",
+ "title": "AI가 글을 쓰고 로봇이 돌보는 세상, ‘인간다움’을 묻는 소설",
+ "spots": [
+  {
+   "name": "휴먼(Human) — 케임브리지 사전 2026 올해의 단어",
+   "dir": "cambridge_human",
+   "type": "manual",
+   "color": "#a3001b",
+   "credit": "케임브리지 사전 제공",
+   "addr": "케임브리지 사전 공식 블로그 ‘Word of the Year 2026’ 대표 이미지 (2026.11.18 발표)",
+   "urls": [
+    {
+     "url": "https://dictionaryblog.cambridge.org/wp-content/uploads/2026/11/WordPress-feature-image-1200-x-720-px.png",
+     "credit": "케임브리지 사전 제공",
+     "src": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/"
+    }
+   ]
+  },
+  {
+   "name": "장강명 『근미래의 풍경』 (해냄, 2026)",
+   "dir": "near_future",
+   "type": "manual",
+   "color": "#5b6b73",
+   "credit": "해냄 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/40473/56/cover500/k972131917_1.jpg",
+     "credit": "해냄 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=404735685"
+    }
+   ]
+  },
+  {
+   "name": "가즈오 이시구로 『클라라와 태양』 (민음사)",
+   "dir": "klara",
+   "type": "manual",
+   "color": "#e0a526",
+   "credit": "민음사 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유) · 2 영화 공식 예고편 캡처 (소니 픽처스 유튜브)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/26722/1/cover500/8937417561_2.jpg",
+     "credit": "민음사 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=267220169"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/wixzainceAE/maxresdefault.jpg",
+     "credit": "소니 픽처스 공식 예고편 캡처",
+     "src": "https://www.youtube.com/watch?v=wixzainceAE"
+    }
+   ]
+  },
+  {
+   "name": "천선란 『천 개의 파랑』 (허블, 2020)",
+   "dir": "thousand_blues",
+   "type": "manual",
+   "color": "#2a5caa",
+   "credit": "허블 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/24895/69/cover500/k882632470_2.jpg",
+     "credit": "허블 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=248956900"
+    }
+   ]
+  },
+  {
+   "name": "테드 창 「소프트웨어 객체의 생애 주기」 『숨』 수록 (엘리, 2019)",
+   "dir": "exhalation",
+   "type": "manual",
+   "color": "#3c3c3c",
+   "credit": "엘리 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/19102/59/cover500/k492635392_3.jpg",
+     "credit": "엘리 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=191025997"
+    }
+   ]
+  },
+  {
+   "name": "이언 매큐언 『나 같은 기계들』 (문학동네, 2023)",
+   "dir": "machines_like_me",
+   "type": "manual",
+   "color": "#8a1c1c",
+   "credit": "문학동네 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/32248/75/cover500/8954694063_1.jpg",
+     "credit": "문학동네 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=322487544"
+    }
+   ]
+  },
+  {
+   "name": "김상원 『아무도 읽지 않습니다』 (황금가지, 2026)",
+   "dir": "nobody_reads",
+   "type": "manual",
+   "color": "#6a4c93",
+   "credit": "황금가지 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/38942/14/cover500/k992137011_1.jpg",
+     "credit": "황금가지 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=389421409"
+    }
+   ]
+  },
+  {
+   "name": "박지선 『루미너스』 (황금가지, 2026)",
+   "dir": "luminous",
+   "type": "manual",
+   "color": "#1f7a8c",
+   "credit": "황금가지 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/39535/47/cover500/k402139635_1.jpg",
+     "credit": "황금가지 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=395354762"
+    }
+   ]
+  },
+  {
+   "name": "예소연·유선혜 『출력되는 마음』 (허블, 2026)",
+   "dir": "printed_mind",
+   "type": "manual",
+   "color": "#4a7c59",
+   "credit": "허블 제공",
+   "addr": "1 국내판 표지 (출판사 제공 표지, 알라딘 상품 페이지 경유)",
+   "urls": [
+    {
+     "url": "https://image.aladin.co.kr/product/39873/15/cover500/k532130315_1.jpg",
+     "credit": "허블 제공",
+     "src": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=398731585"
+    }
+   ]
+  }
+ ]
+}
