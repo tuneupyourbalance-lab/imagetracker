@@ -79,6 +79,59 @@
    "color": "#1f2f3f",
    "naver_place_id": "1339032237",
    "kakao_place_id": "255272920"
+  },
+  {
+   "name": "제스트 · 시그니처",
+   "dir": "zest_sig",
+   "type": "instagram",
+   "account": "zest.seoul",
+   "dl_title": "제스트 시그니처",
+   "keywords": "Z&T ZT gin tonic winter strawberry 딸기 오레가노 유자 진토닉 soy caramel 소이 캐러멜",
+   "color": "#4a3b2a"
+  },
+  {
+   "name": "앨리스 청담 · 시그니처",
+   "dir": "alice_sig",
+   "type": "instagram",
+   "account": "alice_cheongdam",
+   "dl_title": "앨리스 청담 시그니처",
+   "keywords": "quack 꽥꽥 duck 오리 sweet potato 고구마 stout",
+   "color": "#3a2a4a"
+  },
+  {
+   "name": "참 · 시그니처",
+   "dir": "charm_sig",
+   "type": "instagram",
+   "account": "bar.cham",
+   "dl_title": "참 시그니처",
+   "keywords": "누룽지 프레소 nurungji 알밤 밤 카포네 chestnut 보성 녹차 tea",
+   "color": "#5a3a22"
+  },
+  {
+   "name": "M+MS · 시그니처",
+   "dir": "mms_sig",
+   "type": "manual",
+   "credit": "네이버 플레이스",
+   "urls": [
+    {
+     "url": "https://ldb-phinf.pstatic.net/20250803_267/17542159988598xlhC_JPEG/250710_10468.jpg",
+     "credit": "네이버 플레이스",
+     "title": "M+MS 야마",
+     "src": "https://m.place.naver.com/restaurant/1528889568/menu/list"
+    },
+    {
+     "url": "https://ldb-phinf.pstatic.net/20250803_215/1754216016449dM6PO_JPEG/250710_10492.jpg",
+     "credit": "네이버 플레이스",
+     "title": "M+MS 머쉬룸 XX",
+     "src": "https://m.place.naver.com/restaurant/1528889568/menu/list"
+    },
+    {
+     "url": "https://ldb-phinf.pstatic.net/20250803_244/1754216026776DQieC_JPEG/250710_10546.jpg",
+     "credit": "네이버 플레이스",
+     "title": "M+MS 헬리오 에밀",
+     "src": "https://m.place.naver.com/restaurant/1528889568/menu/list"
+    }
+   ]
   }
  ]
 }
