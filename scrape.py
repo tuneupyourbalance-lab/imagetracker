@@ -799,6 +799,11 @@ def _dl_url(web_path, dl_name):
     raw = GITHUB_RAW + web_path.replace("/ref/images", "")
     return f"/api/download?url={_up.quote(raw, safe='')}&filename={_up.quote(dl_name, safe='')}"
 
+def _place_dl_name(spot, source):
+    """네이버/카카오 저장 파일명 = 장소이름-출처 (2026-12-02 seoul-bars 요청, 번호·폴더명 없음)"""
+    place = spot.get("dl_title") or re.sub(r"\s*\(.*?\)", "", spot["name"]).strip()
+    return f"{place}-{source}"
+
 def card_ig(item, spot, slug):
     post_id  = item["post_id"]
     dir_name = spot["dir"]
@@ -825,7 +830,7 @@ def card_naver(item, spot, slug):
   <div class="img-wrap">
     <img src="{web_path}" loading="lazy" onerror="this.closest('.card').style.display='none'">
     <span class="badge" style="background:#03c75a">네이버</span>
-    <a class="dl-btn" href="{_dl_url(web_path, f'{dir_name}_{fname}')}">⬇ 저장</a>
+    <a class="dl-btn" href="{_dl_url(web_path, _place_dl_name(spot, '네이버 플레이스'))}">⬇ 저장</a>
   </div>
   <div class="meta">
     <p class="attr">사진/ 업체제공 (네이버 플레이스)</p>
@@ -880,7 +885,7 @@ def card_kakao(item, spot, slug):
   <div class="img-wrap">
     <img src="{web_path}" loading="lazy" onerror="this.closest('.card').style.display='none'">
     <span class="badge" style="background:#ffcd00;color:#3c1e1e">카카오</span>
-    <a class="dl-btn" href="{_dl_url(web_path, f'{dir_name}_{fname}')}">⬇ 저장</a>
+    <a class="dl-btn" href="{_dl_url(web_path, _place_dl_name(spot, '카카오맵'))}">⬇ 저장</a>
   </div>
   <div class="meta">
     <p class="attr">사진/ 업체제공 (카카오맵)</p>

@@ -303,7 +303,7 @@ def download_image():
         buf.seek(0)
 
         # 파일명엔 공백·하이픈 유지, _upscaled 꼬리표는 붙이지 않음 (2026-11-27 요청)
-        safe_name = re.sub(r'[^\w가-힣\- ]', '_', filename).strip()
+        safe_name = re.sub(r'[^\w가-힣\-+. ]', '_', filename).strip()
 
         return send_file(buf, mimetype='image/jpeg',
                          as_attachment=True,
