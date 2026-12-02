@@ -1,0 +1,84 @@
+{
+ "slug": "seoul-bars",
+ "title": "서울의 바 5, 연말엔 여기서 한 잔 (하퍼스바자 최노아)",
+ "spots": [
+  {
+   "name": "제스트 (Zest)",
+   "dir": "zest",
+   "type": "naver_place",
+   "naver_query": "제스트 청담 바",
+   "addr": "서울 강남구 도산대로55길 26 1층",
+   "color": "#4a3b2a",
+   "naver_place_id": "1723660386",
+   "kakao_place_id": "629498800"
+  },
+  {
+   "name": "앨리스 청담",
+   "dir": "alice_cheongdam",
+   "type": "naver_place",
+   "naver_query": "앨리스 청담",
+   "addr": "서울 강남구 도산대로55길 47 지하 1층",
+   "color": "#3a2a4a"
+  },
+  {
+   "name": "참 (Charm)",
+   "dir": "charm_seochon",
+   "type": "naver_place",
+   "naver_query": "바 참 서촌",
+   "addr": "서울 종로구 자하문로7길 34",
+   "color": "#5a3a22",
+   "naver_place_id": "1245369400",
+   "kakao_place_id": "939585270"
+  },
+  {
+   "name": "M+MS",
+   "dir": "mms",
+   "type": "naver_place",
+   "naver_query": "M+MS 압구정",
+   "addr": "서울 강남구 도산대로49길 32-1",
+   "color": "#2a4a3a",
+   "naver_place_id": "1528889568",
+   "kakao_place_id": "1975800167"
+  },
+  {
+   "name": "르 챔버",
+   "dir": "le_chamber",
+   "type": "naver_place",
+   "naver_query": "르챔버 청담",
+   "addr": "서울 강남구 도산대로55길 42 지하 1층",
+   "color": "#3a2418",
+   "naver_place_id": "35507086",
+   "kakao_place_id": "25689487"
+  },
+  {
+   "name": "기슭",
+   "dir": "giseuk",
+   "type": "naver_place",
+   "naver_query": "기슭 불광 바",
+   "addr": "서울 은평구 연서로38길 4-2",
+   "color": "#2f3a2a",
+   "naver_place_id": "1710020352",
+   "kakao_place_id": "494988677"
+  },
+  {
+   "name": "YMCA",
+   "dir": "ymca_seongsu",
+   "type": "naver_place",
+   "naver_query": "YMCA 성수 바",
+   "addr": "서울 성동구 성덕정15길 12 1층",
+   "color": "#4a2a2a",
+   "naver_place_id": "1819494468",
+   "kakao_place_id": "676499614"
+  },
+  {
+   "name": "더 믹스 랩",
+   "dir": "the_mix_lab",
+   "type": "naver_place",
+   "naver_query": "더믹스랩 가로수길",
+   "addr": "서울 강남구 가로수길 19 지하 1층",
+   "color": "#1f2f3f",
+   "naver_place_id": "1339032237",
+   "kakao_place_id": "255272920"
+  }
+ ]
+}
