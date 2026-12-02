@@ -160,3 +160,8 @@ imagetracker/
 - Vercel 환경변수 불필요 (이미지는 정적 파일로 서빙)
 - git commit 작성자 이메일이 GitHub 계정과 안 맞으면 Vercel이 "Deployment Blocked"로 배포를 막음. 새 PC에서 처음 커밋할 때 `git config user.email`이 자동으로 `{user}@{hostname}.local` 같은 걸로 잡히니, push 전에 `git config user.email "{github-id}@users.noreply.github.com"` 같은 걸로 미리 맞춰둘 것.
 - Vercel 프로젝트에 Deployment Protection(Vercel Authentication)이 켜져 있으면 배포된 URL이 로그인 화면으로 리다이렉트됨. 에디터에게 공유하는 공개 링크이므로 꺼져 있어야 함 (Project Settings → Deployment Protection).
+
+## 한 번에 저장 (2026-12-02)
+- `/ref/{slug}` 페이지를 서빙할 때 `app.py`가 `bulk_download.js`를 `</body>` 앞에 끼워 넣음 → 모든 아티클(기존 포함)에 "⬇ 전체 한 번에 저장"(h1 아래) + 장소별 "⬇ 이 장소 사진 전부 저장" 버튼이 생김.
+- zip은 **브라우저에서** JSZip(cdnjs 3.10.1)으로 만든다. 각 사진은 `/api/download`로 받아 개별 ⬇저장과 똑같은 파일명·업스케일. 같은 이름은 ` 2`, ` 3` 붙임. 로드 실패로 숨겨진 카드는 제외.
+- 서버 zip(`/api/zip`)은 Vercel 응답 4.5MB 제한 때문에 폐기함 — 다시 만들지 말 것.

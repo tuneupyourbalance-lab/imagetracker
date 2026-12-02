@@ -178,6 +178,9 @@ def index():
     return send_file('index.html')
 
 
+BULK_JS = open(os.path.join(os.path.dirname(__file__), 'bulk_download.js'), encoding='utf-8').read() if os.path.exists(os.path.join(os.path.dirname(__file__), 'bulk_download.js')) else ''
+BULK_JS = '<script>' + BULK_JS + '</script>' if BULK_JS else ''
+
 GITHUB_RAW = "https://raw.githubusercontent.com/tuneupyourbalance-lab/imagetracker/master/references/images"
 
 @app.route('/ref/images/<path:filename>')
@@ -190,6 +193,10 @@ def reference(filename):
     base = os.path.join(os.path.dirname(__file__), 'references', filename)
     for path in [base, base + '.html']:
         if os.path.exists(path):
+            if path.endswith('.html'):
+                page = open(path, encoding='utf-8').read()
+                page = page.replace('</body>', BULK_JS + '</body>', 1)
+                return Response(page, mimetype='text/html; charset=utf-8')
             return send_file(path)
     return '페이지를 찾을 수 없어요', 404
 
@@ -265,6 +272,35 @@ def smart_upscale(img, min_px=1000):
     return img, True
 
 
+def fetch_jpeg(url):
+    """원본 URL → (최대해상도 시도, 1000px 미만이면 업스케일) → JPEG bytes"""
+    hires_url = maximize_url(url)
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36',
+        'Referer': '/'.join(url.split('/')[:3])
+    }
+    r = None
+    for fetch_url in [hires_url, url]:
+        try:
+            r = req.get(fetch_url, headers=headers, timeout=15)
+            if r.status_code == 200 and len(r.content) > 5000:
+                break
+        except Exception:
+            continue
+    else:
+        raise RuntimeError('이미지를 가져올 수 없어요')
+    img = Image.open(io.BytesIO(r.content)).convert('RGB')
+    img, _ = smart_upscale(img, min_px=1000)
+    buf = io.BytesIO()
+    img.save(buf, 'JPEG', quality=95, optimize=True)
+    return buf.getvalue()
+
+
+def safe_filename(name):
+    # 파일명엔 공백·하이픈 유지, _upscaled 꼬리표는 붙이지 않음 (2026-11-27 요청)
+    return re.sub(r'[^\w가-힣\-+. ]', '_', name).strip() or 'image'
+
+
 @app.route('/api/download')
 def download_image():
     url = request.args.get('url', '').strip()
@@ -272,42 +308,10 @@ def download_image():
     if not url:
         return '이미지 URL이 없어요', 400
     try:
-        # 1. CDN URL 최대 해상도로 변환
-        hires_url = maximize_url(url)
-
-        headers = {
-            'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36',
-            'Referer': '/'.join(url.split('/')[:3])
-        }
-
-        # 2. 고해상도 URL 시도, 실패하면 원본 URL
-        for fetch_url in [hires_url, url]:
-            try:
-                r = req.get(fetch_url, headers=headers, timeout=15)
-                if r.status_code == 200 and len(r.content) > 5000:
-                    break
-            except Exception:
-                continue
-        else:
-            return '이미지를 가져올 수 없어요', 500
-
-        # 3. 이미지 열기 + RGB 변환
-        img = Image.open(io.BytesIO(r.content)).convert('RGB')
-
-        # 4. 해상도 부족하면 업스케일
-        img, was_upscaled = smart_upscale(img, min_px=1000)
-
-        # 5. JPG 저장 (원본 화질 95)
-        buf = io.BytesIO()
-        img.save(buf, 'JPEG', quality=95, optimize=True)
-        buf.seek(0)
-
-        # 파일명엔 공백·하이픈 유지, _upscaled 꼬리표는 붙이지 않음 (2026-11-27 요청)
-        safe_name = re.sub(r'[^\w가-힣\-+. ]', '_', filename).strip()
-
-        return send_file(buf, mimetype='image/jpeg',
+        data = fetch_jpeg(url)
+        return send_file(io.BytesIO(data), mimetype='image/jpeg',
                          as_attachment=True,
-                         download_name=f'{safe_name}.jpg')
+                         download_name=f'{safe_filename(filename)}.jpg')
     except Exception as e:
         return f'다운로드 실패: {e}', 500
 
