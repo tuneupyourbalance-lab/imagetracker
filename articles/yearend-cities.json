@@ -1,0 +1,700 @@
+{
+ "slug": "yearend-cities",
+ "title": "연말은 빛을 따라, 겨울 여행은 여기야! (하퍼스바자 최노아)",
+ "spots": [
+  {
+   "name": "홍콩 | 윈터페스트 (센트럴·침사추이·코즈웨이베이)",
+   "dir": "hk_winterfest",
+   "type": "manual",
+   "credit": "홍콩관광청 제공",
+   "dl_title": "홍콩 윈터페스트",
+   "addr": "홍콩",
+   "color": "#7a1f2b",
+   "urls": [
+    {
+     "url": "https://www.discoverhongkong.com/content/dam/dhk-cloud/main/events/winterfest/2026/central-960x540-landing.jpg",
+     "credit": "홍콩관광청 제공",
+     "src": "https://www.discoverhongkong.com/eng/what-s-new/events/hong-kong-winterfest.html"
+    },
+    {
+     "url": "https://www.discoverhongkong.com/content/dam/dhk-cloud/main/events/winterfest/2026/tst-winter-wonderland-960x540-landing.jpg",
+     "credit": "홍콩관광청 제공",
+     "src": "https://www.discoverhongkong.com/eng/what-s-new/events/hong-kong-winterfest.html"
+    },
+    {
+     "url": "https://www.discoverhongkong.com/content/dam/dhk-cloud/main/events/winterfest/2026/cwb-winter-wonderland-1920x1080-a.jpg",
+     "credit": "홍콩관광청 제공",
+     "src": "https://www.discoverhongkong.com/eng/what-s-new/events/hong-kong-winterfest.html"
+    },
+    {
+     "url": "https://www.discoverhongkong.com/content/dam/dhk-cloud/main/events/winterfest/2026/nycd-960x540-en.jpg",
+     "credit": "홍콩관광청 제공",
+     "src": "https://www.discoverhongkong.com/eng/what-s-new/events/hong-kong-winterfest.html"
+    },
+    {
+     "url": "https://www.discoverhongkong.com/content/dam/dhk-cloud/main/events/winterfest/2026/winterfest2026-video-thumb.jpg",
+     "credit": "홍콩관광청 제공",
+     "src": "https://www.discoverhongkong.com/eng/what-s-new/events/hong-kong-winterfest.html"
+    },
+    {
+     "url": "https://www.discoverhongkong.com/content/dam/dhk-cloud/main/events/winterfest/2026/winterfest2026-1920x580-en.jpg",
+     "credit": "홍콩관광청 제공",
+     "src": "https://www.discoverhongkong.com/eng/what-s-new/events/hong-kong-winterfest.html"
+    }
+   ]
+  },
+  {
+   "name": "홍콩 | M+ 「신화와 괴물: 아시아 판타지 미술」",
+   "dir": "hk_mplus",
+   "type": "manual",
+   "credit": "M+ 제공",
+   "dl_title": "M+ 신화와 괴물",
+   "addr": "서구룡 문화지구 M+",
+   "color": "#1f3a5a",
+   "urls": [
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/475_Myths__Monsters_KV-05.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    },
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/Myths_and_Monsters_Installation_view_1.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    },
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/Myths_and_Monsters_Installation_view_2.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    },
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/Myths_and_Monsters_Installation_view_3.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    },
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/Myths_and_Monsters_Installation_view_4.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    },
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/Myths_and_Monsters_Installation_view_7.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    },
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/Myths_and_Monsters_Installation_view_9.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    },
+    {
+     "url": "https://webmedia.mplus.org.hk/original_images/Myths_and_Monsters_Installation_view_10.jpg",
+     "credit": "M+ 제공",
+     "src": "https://www.mplus.org.hk/en/exhibitions/myths-and-monsters-the-art-of-fantasy-in-asia/"
+    }
+   ]
+  },
+  {
+   "name": "홍콩 | 바 레오네",
+   "dir": "hk_bar_leone",
+   "type": "manual",
+   "credit": "월드 50 베스트 바 제공",
+   "dl_title": "바 레오네",
+   "addr": "센트럴",
+   "color": "#5a3a22",
+   "urls": [
+    {
+     "url": "https://www.the50.com/bars/best-in-asia/filestore/jpg/bar%20leone-hero_A50BB26-site.jpg",
+     "credit": "월드 50 베스트 바 제공",
+     "src": "https://www.theworlds50best.com/bars/asia/the-list/bar-leone.html"
+    },
+    {
+     "url": "https://www.the50.com/bars/best-in-asia/filestore/jpg/bar%20leone-interior_A50BB26-site.jpg",
+     "credit": "월드 50 베스트 바 제공",
+     "src": "https://www.theworlds50best.com/bars/asia/the-list/bar-leone.html"
+    },
+    {
+     "url": "https://www.the50.com/bars/best-in-asia/filestore/jpg/Bar%20leone%20team_A50BB26-site.jpg",
+     "credit": "월드 50 베스트 바 제공",
+     "src": "https://www.theworlds50best.com/bars/asia/the-list/bar-leone.html"
+    }
+   ]
+  },
+  {
+   "name": "삿포로 | 화이트 일루미네이션",
+   "dir": "sp_illumination",
+   "type": "manual",
+   "credit": "삿포로관광협회 제공",
+   "dl_title": "삿포로 화이트 일루미네이션",
+   "addr": "오도리 공원 외",
+   "color": "#24405a",
+   "urls": [
+    {
+     "url": "https://sapporo.travel/white-illumination/assets/images/top/mv_002.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    },
+    {
+     "url": "https://sapporo.travel/white-illumination/assets/images/top/mv_004.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    },
+    {
+     "url": "https://sapporo.travel/white-illumination/assets/images/top/mv_005.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/illumination/nakajima/main.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/illumination/nakajima/img_001.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/illumination/nakajima/img_002.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    },
+    {
+     "url": "https://www.sapporo.travel/cms/wp-content/uploads/2024/10/イルミ3-1200x868.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    },
+    {
+     "url": "https://www.sapporo.travel/cms/wp-content/uploads/2020/10/illumination_MV3.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://sapporo.travel/white-illumination/"
+    }
+   ]
+  },
+  {
+   "name": "삿포로 | 뮌헨 크리스마스 시장",
+   "dir": "sp_munich",
+   "type": "manual",
+   "credit": "삿포로관광협회 제공",
+   "dl_title": "삿포로 뮌헨 크리스마스 시장",
+   "addr": "오도리 공원 1~2초메",
+   "color": "#6a2a1a",
+   "urls": [
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/main.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/white-illumination/event/munich/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/img_001.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/white-illumination/event/munich/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/img_002.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/white-illumination/event/munich/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/img_003.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/white-illumination/event/munich/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/odori01-1.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/white-illumination/event/munich/"
+    },
+    {
+     "url": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/odori02-1.webp",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/white-illumination/event/munich/"
+    }
+   ]
+  },
+  {
+   "name": "삿포로 | 삿포로 국제예술제 2027",
+   "dir": "sp_siaf",
+   "type": "manual",
+   "credit": "삿포로국제예술제 제공",
+   "dl_title": "삿포로 국제예술제 2027",
+   "addr": "시내 11곳",
+   "color": "#3a3a5a",
+   "urls": [
+    {
+     "url": "https://siaf.jp/cms/wp-content/uploads/2026/06/ogp.png",
+     "credit": "삿포로국제예술제 제공",
+     "src": "https://siaf.jp/en/2027/"
+    },
+    {
+     "url": "https://siaf.jp/cms/wp-content/uploads/2026/10/oldereid-kvam_work_2.jpg",
+     "credit": "삿포로국제예술제 제공",
+     "src": "https://siaf.jp/en/2027/"
+    },
+    {
+     "url": "https://siaf.jp/cms/wp-content/uploads/2026/06/Yuima-Nakazato-2.jpg",
+     "credit": "삿포로국제예술제 제공",
+     "src": "https://siaf.jp/en/2027/"
+    },
+    {
+     "url": "https://siaf.jp/cms/wp-content/uploads/2026/06/015A5008.jpg",
+     "credit": "삿포로국제예술제 제공",
+     "src": "https://siaf.jp/en/2027/"
+    },
+    {
+     "url": "https://siaf.jp/cms/wp-content/uploads/2026/06/th_ENESS-iwagumi-i-Light-Singapore-photo-credit-Finbarr-Fallon-0Q2A5754-B.jpg",
+     "credit": "삿포로국제예술제 제공",
+     "src": "https://siaf.jp/en/2027/"
+    }
+   ]
+  },
+  {
+   "name": "삿포로 | 파르페, 커피, 술, 사토",
+   "dir": "sp_sato",
+   "type": "manual",
+   "credit": "삿포로관광협회 제공",
+   "dl_title": "파르페 커피 술 사토",
+   "addr": "스스키노",
+   "color": "#6a4a2a",
+   "urls": [
+    {
+     "url": "https://s-coupon.mma.jp/img/shop_images/4378/shop_image.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/gourmet/shop/shop_649/"
+    },
+    {
+     "url": "https://s-coupon.mma.jp/img/shop_images/4379/shop_image.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/gourmet/shop/shop_649/"
+    },
+    {
+     "url": "https://s-coupon.mma.jp/img/shop_images/4380/shop_image.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/gourmet/shop/shop_649/"
+    },
+    {
+     "url": "https://s-coupon.mma.jp/img/shop_images/4381/shop_image.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/gourmet/shop/shop_649/"
+    },
+    {
+     "url": "https://s-coupon.mma.jp/img/shop_images/4382/shop_image.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/gourmet/shop/shop_649/"
+    },
+    {
+     "url": "https://s-coupon.mma.jp/img/shop_images/4383/shop_image.jpg",
+     "credit": "삿포로관광협회 제공",
+     "src": "https://www.sapporo.travel/gourmet/shop/shop_649/"
+    }
+   ]
+  },
+  {
+   "name": "코펜하겐 | 티볼리 크리스마스",
+   "dir": "cph_tivoli",
+   "type": "manual",
+   "credit": "티볼리 제공",
+   "dl_title": "티볼리 크리스마스",
+   "addr": "티볼리 가든",
+   "color": "#8a1a1a",
+   "urls": [
+    {
+     "url": "https://cdn.tivoli.dk/media/vs4cdbww/jul-stemning-tivoli-2023-15470658.jpg?width=1600&format=jpeg&quality=85",
+     "credit": "티볼리 제공",
+     "src": "https://tivoli.dk/en/haven-og-forlystelser/saesoner/jul"
+    },
+    {
+     "url": "https://cdn.tivoli.dk/media/oefj11ga/tivoli-garden-jul-15589772.jpg?width=1600&format=jpeg&quality=85",
+     "credit": "티볼리 제공",
+     "src": "https://tivoli.dk/en/haven-og-forlystelser/saesoner/jul"
+    },
+    {
+     "url": "https://cdn.tivoli.dk/media/anvbu420/tivoli_jul_2024_003232_2.jpg?width=1600&format=jpeg&quality=85",
+     "credit": "티볼리 제공",
+     "src": "https://tivoli.dk/en/haven-og-forlystelser/saesoner/jul"
+    },
+    {
+     "url": "https://cdn.tivoli.dk/media/x51njpax/tivoli_jul_2024_005457.jpg?width=1600&format=jpeg&quality=85",
+     "credit": "티볼리 제공",
+     "src": "https://tivoli.dk/en/haven-og-forlystelser/saesoner/jul"
+    },
+    {
+     "url": "https://cdn.tivoli.dk/media/kg4pvuah/jul-stemning-tivoli-2023-15470275.jpg?width=1600&format=jpeg&quality=85",
+     "credit": "티볼리 제공",
+     "src": "https://tivoli.dk/en/haven-og-forlystelser/saesoner/jul"
+    },
+    {
+     "url": "https://cdn.tivoli.dk/media/fqjaf1kz/tivoli_jul_2024_008131.jpg?width=1600&format=jpeg&quality=85",
+     "credit": "티볼리 제공",
+     "src": "https://tivoli.dk/en/haven-og-forlystelser/saesoner/jul"
+    }
+   ]
+  },
+  {
+   "name": "코펜하겐 | 티볼리 (비짓코펜하겐 사진)",
+   "dir": "cph_tivoli_vc",
+   "type": "manual",
+   "credit": "비짓코펜하겐 제공 Photo Jakob Melgaard",
+   "dl_title": "티볼리 크리스마스",
+   "addr": "티볼리 가든",
+   "color": "#8a1a1a",
+   "urls": [
+    {
+     "url": "https://files.guidedanmark.org/files/382/338112_Christmas_at_Tivoli_Gardens_-_Copenhagen_-_Denmark_-_2024__-_Photo_Jakob_Melgaard_2.png",
+     "credit": "비짓코펜하겐 제공 Photo Jakob Melgaard",
+     "src": "https://www.visitcopenhagen.com/copenhagen/planning/christmas-tivoli-gardens-gdk1096403"
+    },
+    {
+     "url": "https://files.guidedanmark.org/files/382/338113_Christmas_-_Tivoli_Gardens_-_Copenhagen-_Denmark-__Photo_Jakob_Melgaard.png",
+     "credit": "비짓코펜하겐 제공 Photo Jakob Melgaard",
+     "src": "https://www.visitcopenhagen.com/copenhagen/planning/christmas-tivoli-gardens-gdk1096403"
+    }
+   ]
+  },
+  {
+   "name": "코펜하겐 | 루이지애나 「레메디오스 바로」",
+   "dir": "cph_varo",
+   "type": "manual",
+   "credit": "루이지애나 현대미술관 제공",
+   "dl_title": "루이지애나 레메디오스 바로",
+   "addr": "훔레베크",
+   "color": "#2a4a4a",
+   "urls": [
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2026/05/untitled-1-of-2-huge_jpg-1.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/remedios-varo/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/10/0167226g-produced-huge_jpg-960x716.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/remedios-varo/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/09/RM1-huge_jpg-1-960x1016.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/remedios-varo/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/10/CST_6328_done-huge_jpg-960x640.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/remedios-varo/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/10/scala_AR00615-huge_jpg-960x1319.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/remedios-varo/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/09/Kati-Horna-Untitled-Portrait-of-Remedios-Varo-in-a-mask-designed-by-Leonora-Carrington-1957-huge_jpg-960x1107.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/remedios-varo/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/10/Paisaje-torre-centauro-huge_jpg-960x1369.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/remedios-varo/"
+    }
+   ]
+  },
+  {
+   "name": "코펜하겐 | 루이지애나 「트레이시 에민」",
+   "dir": "cph_emin",
+   "type": "manual",
+   "credit": "루이지애나 현대미술관 제공",
+   "dl_title": "루이지애나 트레이시 에민",
+   "addr": "훔레베크",
+   "color": "#4a2a3a",
+   "urls": [
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2026/05/7.-Tracey-Emin-The-End-of-Love-2024-©-Tracey-Emin.-Tate.-full_jpg-huge_jpg.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/tracey-emin/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2026/09/TateImages_L03662_HighRes-huge_jpg-960x686.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/tracey-emin/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/11/TE7801-huge_jpg-960x719.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/tracey-emin/"
+    },
+    {
+     "url": "https://louisiana.dk/wp-content/uploads/2025/11/TE7649-huge_jpg_final-960x699.jpg",
+     "credit": "루이지애나 현대미술관 제공",
+     "src": "https://louisiana.dk/en/exhibition/tracey-emin/"
+    }
+   ]
+  },
+  {
+   "name": "코펜하겐 | 크리스마스 빵 (크링글·슈톨렌·루치아 번)",
+   "dir": "cph_bakery",
+   "type": "manual",
+   "credit": "비짓코펜하겐 제공",
+   "dl_title": "코펜하겐 크리스마스 빵",
+   "addr": "",
+   "color": "#6a4a2a",
+   "urls": [
+    {
+     "url": "https://www.visitcopenhagen.com/files/visitcopenhagen.com/2023-11/KB%20Julekringle.jpg",
+     "credit": "비짓코펜하겐 제공",
+     "src": "https://www.visitcopenhagen.com/copenhagen/eat-drink/cakes-and-christmas-delights"
+    },
+    {
+     "url": "https://www.visitcopenhagen.com/files/visitcopenhagen.com/2023-11/2021_copenhagen_michaelgardenia_junothebakery_2.jpeg",
+     "credit": "비짓코펜하겐 제공",
+     "src": "https://www.visitcopenhagen.com/copenhagen/eat-drink/cakes-and-christmas-delights"
+    },
+    {
+     "url": "https://www.visitcopenhagen.com/files/visitcopenhagen.com/2023-11/HartBakeryHolmen_MellanieGand%C3%B8-2.jpg",
+     "credit": "비짓코펜하겐 제공",
+     "src": "https://www.visitcopenhagen.com/copenhagen/eat-drink/cakes-and-christmas-delights"
+    },
+    {
+     "url": "https://www.visitcopenhagen.com/files/visitcopenhagen.com/2023-11/74781_Brd_Pr_Photo.png",
+     "credit": "비짓코펜하겐 제공",
+     "src": "https://www.visitcopenhagen.com/copenhagen/eat-drink/cakes-and-christmas-delights"
+    },
+    {
+     "url": "https://www.visitcopenhagen.com/files/visitcopenhagen.com/2023-11/DanielRasmussen_andersenmaillard-7585.jpg",
+     "credit": "비짓코펜하겐 제공",
+     "src": "https://www.visitcopenhagen.com/copenhagen/eat-drink/cakes-and-christmas-delights"
+    },
+    {
+     "url": "https://www.visitcopenhagen.com/files/visitcopenhagen.com/2024-12/Maria-Kathrine-Preisler-9-large.jpg",
+     "credit": "비짓코펜하겐 제공",
+     "src": "https://www.visitcopenhagen.com/copenhagen/eat-drink/cakes-and-christmas-delights"
+    }
+   ]
+  },
+  {
+   "name": "비엔나 | 크리스마스 마켓·질베스터파트",
+   "dir": "vie_markets",
+   "type": "manual",
+   "credit": "비엔나관광청 제공",
+   "dl_title": "비엔나 크리스마스 마켓",
+   "addr": "시청 광장·슈피텔베르크·구시가지",
+   "color": "#1a3a2a",
+   "urls": [
+    {
+     "url": "https://www.wien.info/resource/image/452992/19x10/1200/630/e17efce2c36e9dcf448bc6af4c723554/C3AA51501BB1AEE1A4FE3E396C78619D/51506-weihnachtsbeleuchtung-rathausplatz.jpg",
+     "credit": "비엔나관광청 제공",
+     "src": "https://www.wien.info/en/lifestyle-scene/christmas"
+    },
+    {
+     "url": "https://www.wien.info/resource/image/291484/3x2/832/561/20c95e5eb64814f750664358e894c2cf/40BD04A8A7BD53BA3A4DE2A93F9ED8F0/50504-wiener-weihnachtstraum-auf-dem-rathausplatz-abends-beleuchtung.webp",
+     "credit": "비엔나관광청 제공",
+     "src": "https://www.wien.info/en/lifestyle-scene/christmas"
+    },
+    {
+     "url": "https://www.wien.info/resource/image/309314/3x2/832/561/4720c9dbbc0419854f504dd67430c273/4B01764F2C17800E1CA1EA6DAFF137FA/silvester-silvesterpfad-graben.webp",
+     "credit": "비엔나관광청 제공",
+     "src": "https://www.wien.info/en/lifestyle-scene/christmas"
+    },
+    {
+     "url": "https://www.wien.info/resource/image/290848/3x2/350/233/c7c500d6535f489ba4ae8a2efebc9e16/5BCAE58437A682AD77C796F87ED2D98C/40828-weihnachtsmarkt-spittelberg-christkindlmarkt-advent-maronistand.webp",
+     "credit": "비엔나관광청 제공",
+     "src": "https://www.wien.info/en/lifestyle-scene/christmas"
+    },
+    {
+     "url": "https://www.wien.info/resource/image/291146/Hero-Header/1890/700/79cab45ff2acd20831fda1bcf6898af3/32B58F031B73FB29B71889CCA0951B41/5-4-weihnachten-52087.webp",
+     "credit": "비엔나관광청 제공",
+     "src": "https://www.wien.info/en/lifestyle-scene/christmas"
+    }
+   ]
+  },
+  {
+   "name": "비엔나 | 빈 필 신년음악회 (투간 소키예프)",
+   "dir": "vie_nyc",
+   "type": "manual",
+   "credit": "빈 필하모닉 제공 Patrice Nin",
+   "dl_title": "빈 필하모닉 신년음악회",
+   "addr": "무지크페라인 황금홀",
+   "color": "#6a5a1a",
+   "urls": [
+    {
+     "url": "https://wph-live.s3.amazonaws.com/media/filer_public_thumbnails/filer_public/28/23/2823d04e-f668-43b5-9556-72696cfe8a1f/screens_sokhiev.jpg__944x531_q85_crop_subject_location-630%2C702_subsampling-2.jpg",
+     "credit": "빈 필하모닉 제공 Patrice Nin",
+     "src": "https://www.wienerphilharmoniker.at/en/magazin/the-new-years-concert-2027-will-be-conducted-by-tugan-sokhiev/6227"
+    }
+   ]
+  },
+  {
+   "name": "비엔나 | 빈 국립오페라 「박쥐」",
+   "dir": "vie_fledermaus",
+   "type": "manual",
+   "credit": "빈 국립오페라 제공",
+   "dl_title": "빈 국립오페라 박쥐",
+   "addr": "빈 국립오페라",
+   "color": "#3a1a1a",
+   "urls": [
+    {
+     "url": "https://www.wiener-staatsoper.at/cdn-cgi/image/width=1920,quality=90/files/Produktionen_Header/Die_Fledermaus/D-Die_Fledermaus_Z9A9662_STAPLE_NIGL.jpg",
+     "credit": "빈 국립오페라 제공",
+     "src": "https://wiener-staatsoper.at/en/calendar/detail/die-fledermaus"
+    },
+    {
+     "url": "https://www.wiener-staatsoper.at/cdn-cgi/image/width=1920,quality=90/files/Produktionen/1_Oper/Die_Fledermaus/Saison_23-24/01_Jan/Fledermaus_21.jpg",
+     "credit": "빈 국립오페라 제공",
+     "src": "https://wiener-staatsoper.at/en/calendar/detail/die-fledermaus"
+    },
+    {
+     "url": "https://www.wiener-staatsoper.at/cdn-cgi/image/width=1920,quality=90/files/Produktionen/1_Oper/Die_Fledermaus/Saison_23-24/01_Jan/Fledermaus_16.jpg",
+     "credit": "빈 국립오페라 제공",
+     "src": "https://wiener-staatsoper.at/en/calendar/detail/die-fledermaus"
+    },
+    {
+     "url": "https://www.wiener-staatsoper.at/cdn-cgi/image/width=1920,quality=90/files/Produktionen/1_Oper/Die_Fledermaus/Saison_24-25/Serie_1/Die_Fledermaus_Z9A0141_NIAVARANI_DE-BILLY_ORCHESTER.jpg",
+     "credit": "빈 국립오페라 제공",
+     "src": "https://wiener-staatsoper.at/en/calendar/detail/die-fledermaus"
+    }
+   ]
+  },
+  {
+   "name": "비엔나 | 알베르티나 「피카소–베이컨」",
+   "dir": "vie_albertina",
+   "type": "manual",
+   "credit": "알베르티나 제공",
+   "dl_title": "알베르티나 피카소 베이컨",
+   "addr": "알베르티나",
+   "color": "#4a3a2a",
+   "urls": [
+    {
+     "url": "https://www.albertina.at/site/assets/files/23527/pablo_picasso_buste_de_femme_1940_museum_berggruen_berlin.1200x0.jpg",
+     "credit": "알베르티나 제공",
+     "src": "https://www.albertina.at/en/exhibitions/picasso-bacon/"
+    }
+   ]
+  },
+  {
+   "name": "비엔나 | 피글뮐러",
+   "dir": "vie_figlmueller",
+   "type": "manual",
+   "credit": "피글뮐러 제공",
+   "dl_title": "피글뮐러",
+   "addr": "볼차일레 본점",
+   "color": "#5a4a1a",
+   "urls": [
+    {
+     "url": "https://www.figlmueller.at/wp-content/uploads/2021/07/figlmueller-slideshow-schnitzel-3000x2192-1-1300x950.jpg",
+     "credit": "피글뮐러 제공",
+     "src": "https://www.figlmueller.at/en/"
+    },
+    {
+     "url": "https://www.figlmueller.at/wp-content/uploads/2021/07/figlmueller-slideshow-wien-3000x2192-1-1300x950.jpg",
+     "credit": "피글뮐러 제공",
+     "src": "https://www.figlmueller.at/en/"
+    },
+    {
+     "url": "https://www.figlmueller.at/wp-content/uploads/2021/07/figlmueller-slideshow-thomas-hans-3000x2192-1-1300x950.jpg",
+     "credit": "피글뮐러 제공",
+     "src": "https://www.figlmueller.at/en/"
+    },
+    {
+     "url": "https://www.figlmueller.at/wp-content/uploads/2021/07/figlmueller-slideshow-hans-wein-3000x2192-1-1300x950.jpg",
+     "credit": "피글뮐러 제공",
+     "src": "https://www.figlmueller.at/en/"
+    }
+   ]
+  },
+  {
+   "name": "서울 | 서울윈터페스티벌 (빛초롱·광화문 마켓·한강)",
+   "dir": "seo_winter",
+   "type": "manual",
+   "credit": "서울시 제공",
+   "dl_title": "서울윈터페스티벌",
+   "addr": "청계천·광화문광장·뚝섬",
+   "color": "#1a2a5a",
+   "urls": [
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/LKmshAjkKVxgKXPHIYBEbrVqyOufLpPj.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/fdwBSXjphfVDRsPnBELtpRmoBpkHoBdW.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/JiRGvNeRoRlbzBzyVmgjAKcVZHqvSCZV.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/OuhjYaOfvvzVBYcxBMPxEikiEtSfYLnp.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/dxpwYPGvtTcfchkLaAaLUdMbWouUkpWT.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/nEabzssdauFrbshiUIiWZqMrkcFrEBiU.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/tzMUDdrhqAsSjmHjzIOgsZKLvEzpoKZG.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/QpHcIPcyEssAJPJnybEntnPXZKawjKVU.jpg",
+     "credit": "서울시 제공",
+     "src": "https://mediahub.seoul.go.kr/archives/2020167"
+    }
+   ]
+  },
+  {
+   "name": "서울 | 서울빛초롱축제",
+   "dir": "seo_lantern",
+   "type": "manual",
+   "credit": "한국관광공사 제공",
+   "dl_title": "서울빛초롱축제",
+   "addr": "청계광장~삼일교",
+   "color": "#5a2a1a",
+   "urls": [
+    {
+     "url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/bcd79254-697d-47f5-a408-e022f0e9f7fd_96.jpg",
+     "credit": "한국관광공사 제공",
+     "src": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732"
+    },
+    {
+     "url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/bcd79254-697d-47f5-a408-e022f0e9f7fd_97.jpg",
+     "credit": "한국관광공사 제공",
+     "src": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732"
+    },
+    {
+     "url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/bcd79254-697d-47f5-a408-e022f0e9f7fd_98.jpg",
+     "credit": "한국관광공사 제공",
+     "src": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732"
+    },
+    {
+     "url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/bcd79254-697d-47f5-a408-e022f0e9f7fd_99.jpg",
+     "credit": "한국관광공사 제공",
+     "src": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732"
+    },
+    {
+     "url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/bcd79254-697d-47f5-a408-e022f0e9f7fd_100.jpg",
+     "credit": "한국관광공사 제공",
+     "src": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732"
+    },
+    {
+     "url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/bcd79254-697d-47f5-a408-e022f0e9f7fd_101.jpg",
+     "credit": "한국관광공사 제공",
+     "src": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732"
+    },
+    {
+     "url": "https://kfescdn.visitkorea.or.kr/kfes/upload/contents/db/bcd79254-697d-47f5-a408-e022f0e9f7fd_102.jpg",
+     "credit": "한국관광공사 제공",
+     "src": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732"
+    }
+   ]
+  }
+ ]
+}
