@@ -868,7 +868,7 @@ def card_diningcode(item, spot, slug):
   <div class="img-wrap">
     <img src="{web_path}" loading="lazy" onerror="this.closest('.card').style.display='none'">
     <span class="badge" style="background:#ff5722">다이닝코드</span>
-    <a class="dl-btn" href="{_dl_url(web_path, f'{dir_name}_{fname}')}">⬇ 저장</a>
+    <a class="dl-btn" href="{_dl_url(web_path, _place_dl_name(spot, '다이닝코드'))}">⬇ 저장</a>
   </div>
   <div class="meta">
     <p class="attr" style="color:#c0392b">⚠️ 저작권 확인 필요 · 업로드 {age}</p>

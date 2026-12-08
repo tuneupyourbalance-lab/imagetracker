@@ -1,0 +1,16 @@
+{
+  "slug": "winter-seafood",
+  "title": "방어 아니어도 괜찮아, 서울 겨울 해산물 스폿 (하퍼스바자 최노아)",
+  "spots": [
+    {"name": "원효굴찜", "dir": "wonhyo_gulijim", "type": "naver_place", "naver_query": "원효굴찜", "addr": "서울 용산구 원효로 143", "color": "#4b5d67", "naver_place_id": "1657753878", "kakao_place_id": "1554604357"},
+    {"name": "노량진수산시장", "dir": "noryangjin", "type": "kakao_place", "kakao_query": "노량진수산물도매시장", "addr": "서울 동작구 노들로 674", "color": "#2f4858", "kakao_place_id": "8205369"},
+    {"name": "새벽밤바다 강남본점", "dir": "saebyeok_bambada", "type": "naver_place", "naver_query": "새벽밤바다 강남본점", "addr": "서울 강남구 선릉로76길 27 1층", "color": "#1d3557", "naver_place_id": "1204581717"},
+    {"name": "해물명가 구룡포", "dir": "guryongpo", "type": "naver_place", "naver_query": "해물명가 구룡포", "addr": "서울 영등포구 영신로54길 8-2", "color": "#6b4226", "naver_place_id": "1837542635", "kakao_place_id": "724102308"},
+    {"name": "영덕회식당", "dir": "yeongdeok", "type": "naver_place", "naver_query": "영덕회식당 충무로", "addr": "서울 중구 창경궁로1길 6", "color": "#7a3b2e", "naver_place_id": "11592607", "kakao_place_id": "8002833"},
+    {"name": "횟집산이네 광화문", "dir": "sanine", "type": "naver_place", "naver_query": "횟집산이네 광화문", "addr": "서울 종로구 새문안로5길 5-3 2층", "color": "#3d5a80", "naver_place_id": "1058206397", "kakao_place_id": "1591280579"},
+    {"name": "연남어부", "dir": "yeonnam_eobu", "type": "naver_place", "naver_query": "연남어부", "addr": "서울 마포구 동교로 220 1층", "color": "#264653", "naver_place_id": "1351531666", "kakao_place_id": "229324357"},
+    {"name": "남해바다", "dir": "namhae_bada", "type": "naver_place", "naver_query": "남해바다 공덕", "addr": "서울 마포구 토정로37길 46", "color": "#005f73", "naver_place_id": "13575286", "kakao_place_id": "12288962"},
+    {"name": "소랑도", "dir": "sorangdo", "type": "naver_place", "naver_query": "소랑도 군자", "addr": "서울 광진구 천호대로111길 41 (원고: 긴고랑로 70)", "color": "#5e548e", "naver_place_id": "1738768651", "kakao_place_id": "26902018"},
+    {"name": "대현굴국밥", "dir": "daehyeon_gulgukbap", "type": "naver_place", "naver_query": "대현굴국밥 송파", "addr": "서울 송파구 백제고분로33길 3", "color": "#495057", "naver_place_id": "18485636", "kakao_place_id": "10323753"}
+  ]
+}
