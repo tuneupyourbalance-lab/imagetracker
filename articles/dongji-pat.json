@@ -1,0 +1,253 @@
+{
+  "slug": "dongji-pat",
+  "title": "동지를 맞이하는 방법, 팥으로 만든 모든 것 (하퍼스바자 최노아)",
+  "spots": [
+    {
+      "name": "신당동천팥죽",
+      "dir": "cheon_patjuk",
+      "type": "naver_place",
+      "naver_query": "신당동천팥죽",
+      "addr": "서울 중구 다산로44길 33",
+      "color": "#8b2e2e",
+      "naver_place_id": "11822415",
+      "kakao_place_id": "9842753"
+    },
+    {
+      "name": "발우공양",
+      "dir": "baru",
+      "type": "naver_place",
+      "naver_query": "발우공양",
+      "addr": "서울 종로구 우정국로 56 템플스테이 통합정보센터 5층",
+      "color": "#8b2e2e",
+      "naver_place_id": "13458088",
+      "kakao_place_id": "21959342"
+    },
+    {
+      "name": "팥동동",
+      "dir": "patdongdong",
+      "type": "naver_place",
+      "naver_query": "팥동동 은평",
+      "addr": "서울 은평구 연서로48길 31 1층",
+      "color": "#8b2e2e",
+      "naver_place_id": "1615186120",
+      "kakao_place_id": "966115628"
+    },
+    {
+      "name": "모찌방",
+      "dir": "mochibang",
+      "type": "naver_place",
+      "naver_query": "모찌방",
+      "addr": "서울 강남구 삼성로75길 41 1층",
+      "color": "#8b2e2e",
+      "naver_place_id": "1181202233",
+      "kakao_place_id": "269779063"
+    },
+    {
+      "name": "적당",
+      "dir": "jeokdang",
+      "type": "naver_place",
+      "naver_query": "적당 을지로",
+      "addr": "서울 중구 을지로 29 1층",
+      "color": "#8b2e2e",
+      "naver_place_id": "1250997417",
+      "kakao_place_id": "1345866783"
+    },
+    {
+      "name": "고려당 '서울빵'",
+      "dir": "seoulppang",
+      "type": [
+        "manual",
+        "naver_place"
+      ],
+      "naver_query": "고려당 롯데백화점 본점",
+      "naver_place_id": "1069280985",
+      "addr": "롯데백화점 본점 지하 1층 · 신세계백화점 강남점",
+      "color": "#a0522d",
+      "dl_title": "고려당 서울빵",
+      "credit": "서울시 제공",
+      "urls": [
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/04/KYBDrPyzVVqnfGtwUVWOuTBungziKlgi.jpg",
+          "credit": "서울시 제공",
+          "src": "https://mediahub.seoul.go.kr/archives/2017827",
+          "title": "고려당 서울 단팥빵"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/04/uixGIkmnGWCnZMDVBbIwrYbABPsmOdyq.jpg",
+          "credit": "서울시 제공",
+          "src": "https://mediahub.seoul.go.kr/archives/2017827",
+          "title": "고려당 서울빵"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/04/VJvXYMYlWZfOJWbofWcDFbFwmQqCkwqn.jpg",
+          "credit": "서울시 제공",
+          "src": "https://mediahub.seoul.go.kr/archives/2017827",
+          "title": "고려당 서울 단팥빵"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/04/tbdcqDuzZKfApJAtdlliRbXTOxrCMdSC.jpg",
+          "credit": "서울시 제공",
+          "src": "https://mediahub.seoul.go.kr/archives/2017827",
+          "title": "고려당 서울빵 매장"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/07/AwUcZhPkORbxHktBhSckfWKfpSBpXiHn.jpg",
+          "credit": "서울시 제공",
+          "src": "https://mediahub.seoul.go.kr/archives/2018882",
+          "title": "고려당 서울 밤단팥빵"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/07/CzopqWjNunWSvgfHZmfNQXTlRqqVfHnB.jpg",
+          "credit": "서울시 제공",
+          "src": "https://mediahub.seoul.go.kr/archives/2018882",
+          "title": "고려당 서울 밤단팥빵"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/07/vQVVqDIBOjAFAGzWwPLUDeWMtdVogcaZ.jpg",
+          "credit": "서울시 제공",
+          "src": "https://mediahub.seoul.go.kr/archives/2018882",
+          "title": "고려당 서울 단팥빵"
+        }
+      ]
+    },
+    {
+      "name": "서울호랭이",
+      "dir": "seoul_horangi",
+      "type": "naver_place",
+      "naver_query": "서울호랭이 명동",
+      "addr": "서울 중구 명동길 65 보림빌딩 1층",
+      "color": "#8b2e2e",
+      "naver_place_id": "3419939218"
+    },
+    {
+      "name": "오복떡집",
+      "dir": "obok",
+      "type": "naver_place",
+      "naver_query": "오복떡집 성수",
+      "addr": "서울 성동구 성덕정길 32",
+      "color": "#8b2e2e",
+      "naver_place_id": "11722259",
+      "kakao_place_id": "1409315747"
+    },
+    {
+      "name": "순수떡방",
+      "dir": "sunsu",
+      "type": "naver_place",
+      "naver_query": "순수떡방 제기동",
+      "addr": "서울 동대문구 제기로 4 1층",
+      "color": "#8b2e2e",
+      "naver_place_id": "20934896",
+      "kakao_place_id": "119527216"
+    },
+    {
+      "name": "몰랑이수",
+      "dir": "mollang_isu",
+      "type": [
+        "naver_place",
+        "manual"
+      ],
+      "naver_query": "몰랑이수",
+      "addr": "서울 동작구 동작대로29길 9 (사당동 남성사계시장)",
+      "color": "#8b2e2e",
+      "naver_place_id": "1589459612",
+      "kakao_place_id": "1795372527",
+      "dl_title": "몰랑이수",
+      "urls": [
+        {
+          "url": "https://dnvefa72aowie.cloudfront.net/business/bizPlatform/profile/7953960/1693807743728/SU1HXzAxMzkuanBlZw==.jpeg?q=95&s=1440x1440&t=inside",
+          "credit": "당근 업체 제공",
+          "src": "https://www.daangn.com/kr/local-profile/%EB%AA%B0%EB%9E%91%EC%9D%B4%EC%88%98-dj4qn7m8dmtq/"
+        },
+        {
+          "url": "https://dnvefa72aowie.cloudfront.net/capri/bizPlatform/profile/7953960/1693807808431/SU1HXzIyNTkuanBlZw==.jpeg?q=95&s=1440x1440&t=inside&service=business-profile",
+          "credit": "당근 업체 제공",
+          "src": "https://www.daangn.com/kr/local-profile/%EB%AA%B0%EB%9E%91%EC%9D%B4%EC%88%98-dj4qn7m8dmtq/"
+        }
+      ]
+    },
+    {
+      "name": "서울신라호텔 '더 라이브러리' 스노위 팥죽",
+      "dir": "shilla_library",
+      "type": [
+        "manual",
+        "naver_place"
+      ],
+      "naver_query": "서울신라호텔 더 라이브러리",
+      "naver_place_id": "21033873",
+      "addr": "서울 중구 동호로 249 서울신라호텔 1층",
+      "color": "#3b2f2f",
+      "dl_title": "서울신라호텔 스노위 팥죽",
+      "credit": "서울신라호텔 제공",
+      "urls": [
+        {
+          "url": "https://cdn.specialtimes.co.kr/news/photo/202612/492567_476608_4014.jpg",
+          "credit": "서울신라호텔 제공",
+          "src": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492567",
+          "title": "서울신라호텔 스노위 팥죽·윈터 베리 베일"
+        }
+      ]
+    },
+    {
+      "name": "팥알로",
+      "dir": "patallo",
+      "type": "naver_place",
+      "naver_query": "팥알로 한남",
+      "addr": "서울 용산구 독서당로 65-3 언고오피스텔 1층 101-3호",
+      "color": "#8b2e2e",
+      "naver_place_id": "1446588781",
+      "kakao_place_id": "404118169"
+    },
+    {
+      "name": "남산골한옥마을 '2026 남산골 세시절기 <동지>'",
+      "dir": "namsangol",
+      "type": "manual",
+      "addr": "12월 19일 11:00~16:00 · 사진은 2025년 동지 행사",
+      "color": "#b22222",
+      "dl_title": "남산골한옥마을 동지",
+      "urls": [
+        {
+          "url": "https://cdn.newstap.co.kr/news/photo/202612/340220_452358_4149.jpg",
+          "credit": "남산골한옥마을 제공",
+          "src": "https://www.newstap.co.kr/news/articleView.html?idxno=340220",
+          "title": "남산골한옥마을 동지 체험"
+        },
+        {
+          "url": "https://cdn.slist.kr/news/photo/202612/790146_1205324_369.jpg",
+          "credit": "남산골한옥마을 제공",
+          "src": "https://www.slist.kr/news/articleView.html?idxno=790146",
+          "title": "남산골한옥마을 동지"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2025/12/xIGiINPhFpydOdDlalmyilLnSjbRRHvN.jpg",
+          "credit": "서울시 미디어허브 이선미",
+          "src": "https://mediahub.seoul.go.kr/archives/2016612",
+          "title": "남산골한옥마을 동지 행사"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2025/12/EWfxvYhddRCPXZJcDjxRARfUOznuIkVo.jpg",
+          "credit": "서울시 미디어허브 이선미",
+          "src": "https://mediahub.seoul.go.kr/archives/2016612",
+          "title": "남산골한옥마을 동지책력"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2025/12/ynyjWozYMaKMxDBlsyNfZTFytQaZoOlC.jpg",
+          "credit": "서울시 미디어허브 이선미",
+          "src": "https://mediahub.seoul.go.kr/archives/2016612",
+          "title": "남산골한옥마을 팥떡 팥차"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2025/12/ZAzAzWLAdqOcImiVGNRATBjgAATOUNSj.jpg",
+          "credit": "서울시 미디어허브 이선미",
+          "src": "https://mediahub.seoul.go.kr/archives/2016612",
+          "title": "남산골한옥마을 팥죽 리스"
+        },
+        {
+          "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2025/12/PsfhxUvBIVDcepfAGFcBEvINdUbvwJmQ.jpg",
+          "credit": "서울시 미디어허브 이선미",
+          "src": "https://mediahub.seoul.go.kr/archives/2016612",
+          "title": "남산골한옥마을 동지 부적"
+        }
+      ]
+    }
+  ]
+}
