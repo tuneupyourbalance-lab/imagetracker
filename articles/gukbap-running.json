@@ -1,0 +1,198 @@
+{
+ "slug": "gukbap-running",
+ "title": "해 짧은 겨울, 달린 뒤 뜨끈한 한 그릇 러닝 코스 여섯 (하퍼스바자 최노아)",
+ "spots": [
+  {
+   "name": "설이동",
+   "dir": "seolidong",
+   "type": "naver_place",
+   "naver_query": "설이동",
+   "addr": "서울 종로구 종로3길 24-17 1층 · 광화문 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "2010283062",
+   "kakao_place_id": "171538590"
+  },
+  {
+   "name": "안덕",
+   "dir": "andeok",
+   "type": "naver_place",
+   "naver_query": "안덕 서촌",
+   "addr": "서울 종로구 자하문로17길 18 · 광화문 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "1786381039",
+   "kakao_place_id": "574911495"
+  },
+  {
+   "name": "마다옥",
+   "dir": "madaok",
+   "type": "naver_place",
+   "naver_query": "마다옥",
+   "addr": "서울 용산구 후암로28길 7 1층 · 남산 북측순환로 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "2076161897",
+   "kakao_place_id": "181498567"
+  },
+  {
+   "name": "송정",
+   "dir": "songjeong",
+   "type": "naver_place",
+   "naver_query": "송정 망원동",
+   "addr": "서울 마포구 월드컵로17길 38 지하 1층 · 월드컵공원 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "1326051533",
+   "kakao_place_id": "371337349"
+  },
+  {
+   "name": "공탕 강남고속버스터미널점",
+   "dir": "gongtang",
+   "type": [
+    "naver_place",
+    "instagram"
+   ],
+   "naver_query": "공탕 센트럴시티점",
+   "addr": "서울 서초구 신반포로 176 센트럴시티 1층 109호 · 잠원-반포한강 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "2001444934",
+   "kakao_place_id": "1936422801",
+   "account": "gongtang_seoul",
+   "keywords": "공탕 곰탕 터미널 센트럴시티 미나리전"
+  },
+  {
+   "name": "아오내순대",
+   "dir": "aonae",
+   "type": "naver_place",
+   "naver_query": "아오내순대 본점",
+   "addr": "서울 성동구 서울숲길 51-1 · 서울숲 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "1107054430",
+   "kakao_place_id": "75989539"
+  },
+  {
+   "name": "아오내순대 (참고: 여의도점·코엑스몰점 업체 사진)",
+   "dir": "aonae_branch",
+   "type": "naver_place",
+   "naver_query": "아오내순대 여의도점",
+   "naver_place_id": "1861047379",
+   "kakao_place_id": "779005209",
+   "addr": "같은 브랜드 다른 지점 · 메뉴 동일 확인 필요",
+   "color": "#7a4b2a"
+  },
+  {
+   "name": "아오내순대 코엑스몰점 (참고)",
+   "dir": "aonae_coex",
+   "type": "naver_place",
+   "naver_query": "아오내순대 코엑스몰점",
+   "naver_place_id": "2072944685",
+   "kakao_place_id": "1241027272",
+   "addr": "같은 브랜드 다른 지점",
+   "color": "#7a4b2a"
+  },
+  {
+   "name": "돼지공탕 하우",
+   "dir": "hau",
+   "type": [
+    "naver_place",
+    "instagram"
+   ],
+   "naver_query": "돼지공탕 하우 성수본점",
+   "addr": "서울 성동구 아차산로7길 36 · 서울숲 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "1559602117",
+   "kakao_place_id": "1159905218",
+   "account": "hau_summerrain",
+   "keywords": "공탕 돼지 국밥 하우"
+  },
+  {
+   "name": "그레이스국밥",
+   "dir": "grace",
+   "type": "naver_place",
+   "naver_query": "그레이스국밥",
+   "addr": "서울 마포구 마포대로12길 18 · 경의선숲길 코스",
+   "color": "#7a4b2a",
+   "naver_place_id": "1910505525",
+   "kakao_place_id": "1403726113"
+  },
+  {
+   "name": "광화문역 러너지원공간",
+   "dir": "runbase_gwanghwamun",
+   "type": [
+    "manual",
+    "naver_place"
+   ],
+   "naver_query": "광화문역 러너지원공간",
+   "naver_place_id": "2062407319",
+   "kakao_place_id": "1127774974",
+   "addr": "5호선 광화문역 지하 · 광화문 코스 출발",
+   "color": "#2f5d50",
+   "dl_title": "광화문역 러너지원공간",
+   "urls": [
+    {
+     "url": "https://wimg.heraldcorp.com/news/cms/2025/10/22/news-p.v1.20251022.4b4be65a79314d06838fe535caf4043f_P1.jpg",
+     "credit": "서울시 제공 ⓒBojune Kwon(설계 플롯건축사사무소)",
+     "src": "https://www.koreaherald.com/article/10598934",
+     "title": "광화문역 러너지원공간 외관"
+    },
+    {
+     "url": "https://img.marieclairekorea.com//2025/10/mck_68fb1ec8ab0fc-1024x728.jpg",
+     "credit": "서울시 제공 ⓒBojune Kwon(설계 플롯건축사사무소)",
+     "src": "https://www.marieclairekorea.com/?p=486705",
+     "title": "광화문역 러너지원공간 내부"
+    }
+   ]
+  },
+  {
+   "name": "회현역 러너지원공간",
+   "dir": "runbase_hoehyeon",
+   "type": [
+    "manual",
+    "naver_place"
+   ],
+   "naver_query": "회현역 러너지원공간",
+   "naver_place_id": "2145222196",
+   "addr": "4호선 회현역 · 남산 북측순환로 코스 출발",
+   "color": "#2f5d50",
+   "dl_title": "회현역 러너지원공간",
+   "urls": [
+    {
+     "url": "https://img.hankyung.com/photo/202604/01.44033452.1.png",
+     "credit": "서울시 제공",
+     "src": "https://www.hankyung.com/article/202604228303i",
+     "title": "회현역 러너지원공간 외관"
+    },
+    {
+     "url": "https://img.marieclairekorea.com//2025/10/mck_68fb1f39711e9-1152x1536.jpg",
+     "credit": "서울시 제공 ⓒBojune Kwon(설계 플롯건축사사무소)",
+     "src": "https://www.marieclairekorea.com/?p=486705",
+     "title": "회현역 러너지원공간 내부"
+    }
+   ]
+  },
+  {
+   "name": "월드컵경기장역 러너지원공간",
+   "dir": "runbase_worldcup",
+   "type": [
+    "manual",
+    "naver_place"
+   ],
+   "naver_query": "월드컵경기장역 러너지원공간",
+   "naver_place_id": "2146964669",
+   "addr": "6호선 월드컵경기장역 · 월드컵공원 코스 출발",
+   "color": "#2f5d50",
+   "dl_title": "월드컵경기장역 러너지원공간",
+   "urls": [
+    {
+     "url": "https://img.etoday.co.kr/pto_db/2025/10/20251022094200_2241929_653_464.jpg",
+     "credit": "서울시 제공",
+     "src": "https://www.etoday.co.kr/news/view/2517128",
+     "title": "월드컵경기장역 러너지원공간 외관"
+    },
+    {
+     "url": "https://wimg.heraldcorp.com/news/cms/2025/10/22/news-p.v1.20251022.0355f755c4af4de0acf52b05d1d2fc34_P1.jpg",
+     "credit": "서울시 제공 ⓒBojune Kwon(설계 플롯건축사사무소)",
+     "src": "https://www.koreaherald.com/article/10598934",
+     "title": "월드컵경기장역 러너지원공간 락커룸"
+    }
+   ]
+  }
+ ]
+}
