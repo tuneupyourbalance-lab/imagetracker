@@ -1,0 +1,105 @@
+{
+ "slug": "bosingak-nopo",
+ "title": "47년 만에 새 단장한 보신각 노포 맛집 5 (하퍼스바자 최노아)",
+ "spots": [
+  {
+   "name": "보신각",
+   "dir": "bosingak",
+   "type": "manual",
+   "addr": "서울 종로구 종로 54 · 사진은 보수 공사 전 모습",
+   "color": "#b22222",
+   "dl_title": "보신각",
+   "urls": [
+    {
+     "url": "https://korean.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=49985&fileTy=MEDIA&fileNo=1",
+     "credit": "서울관광재단 제공",
+     "src": "https://korean.visitseoul.net/attractions/%EB%B3%B4%EC%8B%A0%EA%B0%81%EC%83%81%EC%84%A4%ED%83%80%EC%A2%85%ED%96%89%EC%82%AC/KOP001904",
+     "title": "보신각 전경"
+    },
+    {
+     "url": "https://korean.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=49978&fileTy=MEDIA&fileNo=1",
+     "credit": "서울관광재단 제공",
+     "src": "https://korean.visitseoul.net/attractions/%EB%B3%B4%EC%8B%A0%EA%B0%81%EC%83%81%EC%84%A4%ED%83%80%EC%A2%85%ED%96%89%EC%82%AC/KOP001904",
+     "title": "보신각 종 정면"
+    },
+    {
+     "url": "https://korean.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=49979&fileTy=MEDIA&fileNo=1",
+     "credit": "서울관광재단 제공",
+     "src": "https://korean.visitseoul.net/attractions/%EB%B3%B4%EC%8B%A0%EA%B0%81%EC%83%81%EC%84%A4%ED%83%80%EC%A2%85%ED%96%89%EC%82%AC/KOP001904",
+     "title": "보신각 종 측면"
+    },
+    {
+     "url": "https://korean.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=49980&fileTy=MEDIA&fileNo=1",
+     "credit": "서울관광재단 제공",
+     "src": "https://korean.visitseoul.net/attractions/%EB%B3%B4%EC%8B%A0%EA%B0%81%EC%83%81%EC%84%A4%ED%83%80%EC%A2%85%ED%96%89%EC%82%AC/KOP001904",
+     "title": "보신각 타종"
+    },
+    {
+     "url": "https://korean.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=49981&fileTy=MEDIA&fileNo=1",
+     "credit": "서울관광재단 제공",
+     "src": "https://korean.visitseoul.net/attractions/%EB%B3%B4%EC%8B%A0%EA%B0%81%EC%83%81%EC%84%A4%ED%83%80%EC%A2%85%ED%96%89%EC%82%AC/KOP001904",
+     "title": "보신각 상설 타종 행사"
+    }
+   ]
+  },
+  {
+   "name": "이문설농탕",
+   "dir": "imun",
+   "type": "naver_place",
+   "naver_query": "이문설농탕",
+   "addr": "서울 종로구 우정국로 38-13",
+   "color": "#8b2e2e",
+   "naver_place_id": "11711983",
+   "kakao_place_id": "24725293"
+  },
+  {
+   "name": "백부장집 닭한마리 본관",
+   "dir": "baekbujang",
+   "type": "naver_place",
+   "naver_query": "백부장집 닭한마리",
+   "addr": "서울 종로구 삼봉로 100-1",
+   "color": "#8b2e2e",
+   "naver_place_id": "11601095",
+   "kakao_place_id": "8381402"
+  },
+  {
+   "name": "백부장집 닭한마리 별관",
+   "dir": "baekbujang2",
+   "type": "kakao_place",
+   "kakao_query": "백부장집닭한마리 별관",
+   "kakao_place_id": "210216205",
+   "addr": "서울 종로구 종로7길 41",
+   "color": "#8b2e2e"
+  },
+  {
+   "name": "열차집",
+   "dir": "yeolcha",
+   "type": "naver_place",
+   "naver_query": "열차집",
+   "addr": "서울 종로구 종로7길 47 1층",
+   "color": "#8b2e2e",
+   "naver_place_id": "11626180",
+   "kakao_place_id": "13092177"
+  },
+  {
+   "name": "삼해집",
+   "dir": "samhae",
+   "type": "naver_place",
+   "naver_query": "삼해집 종로점",
+   "addr": "서울 종로구 수표로20길 16-15",
+   "color": "#8b2e2e",
+   "naver_place_id": "1368773774",
+   "kakao_place_id": "9820808"
+  },
+  {
+   "name": "영춘옥",
+   "dir": "yeongchun",
+   "type": "naver_place",
+   "naver_query": "영춘옥",
+   "addr": "서울 종로구 돈화문로5가길 13",
+   "color": "#8b2e2e",
+   "naver_place_id": "11712508",
+   "kakao_place_id": "8005800"
+  }
+ ]
+}
