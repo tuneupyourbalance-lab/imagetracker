@@ -74,12 +74,36 @@
   {
    "name": "열차집",
    "dir": "yeolcha",
-   "type": "naver_place",
+   "type": [
+    "naver_place",
+    "manual"
+   ],
    "naver_query": "열차집",
    "addr": "서울 종로구 종로7길 47 1층",
    "color": "#8b2e2e",
    "naver_place_id": "11626180",
-   "kakao_place_id": "13092177"
+   "kakao_place_id": "13092177",
+   "dl_title": "열차집",
+   "urls": [
+    {
+     "url": "https://ldb-phinf.pstatic.net/20231212_108/170230754682339a9g_JPEG/IMG_0998.JPG",
+     "credit": "네이버 플레이스 열차집 업체 등록 사진",
+     "src": "https://m.place.naver.com/restaurant/11626180/menu/list",
+     "title": "열차집 원조빈대떡"
+    },
+    {
+     "url": "https://ldb-phinf.pstatic.net/20251029_174/1761707863603KTqGP_JPEG/20250703_162943.jpg",
+     "credit": "네이버 플레이스 열차집 업체 등록 사진",
+     "src": "https://m.place.naver.com/restaurant/11626180/menu/list",
+     "title": "열차집 빈대떡"
+    },
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDSu0SMbTNJaxNBS4s7NjeU2NrQzyDDeSHOApDGOVTTUjTL6CxVyBvF0wD7J6aeu0dSeC9jn7yOpj6q0FcwZ5bGDYY-xM144467j0G7Zo496ohUu2Zt4-DMMFOAs1UcLJSp2q3aS6h7wDe/s1600/trainhouse.JPG",
+     "credit": "열차집 공식 블로그",
+     "src": "http://trainhouse.blogspot.com/",
+     "title": "열차집 골목 외관 (2010)"
+    }
+   ]
   },
   {
    "name": "삼해집",
