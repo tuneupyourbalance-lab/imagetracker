@@ -299,18 +299,24 @@
    ]
   },
   {
-   "name": "롯데웰푸드 젤리 먹은 스크류바",
+   "name": "롯데웰푸드 젤리 신제품",
    "dir": "jellybar",
    "type": "manual",
-   "addr": "트렌드 · '젤리 먹은 죠스바·스크류바' 시리즈",
+   "addr": "트렌드 · 젤리 먹은 스크류바·죠스바, 떡볶이맛 젤리",
    "color": "#555",
-   "dl_title": "롯데웰푸드 젤리 먹은 스크류바",
+   "dl_title": "롯데웰푸드 젤리 신제품",
    "urls": [
     {
      "url": "https://ecn.edailystatic.com/data/ecn/image/2026/07/22/ecn20260722000023.1280x.0.jpg",
      "credit": "롯데웰푸드 제공",
      "src": "https://economist.co.kr/article/view/ecn202607220017",
      "title": "롯데웰푸드 젤리 먹은 스크류바"
+    },
+    {
+     "url": "https://ecn.edailystatic.com/data/ecn/image/2026/07/30/ecn20260730000064.1280x.0.jpg",
+     "credit": "롯데웰푸드 제공",
+     "src": "https://economist.co.kr/article/view/ecn202607300051",
+     "title": "롯데웰푸드 짱매워요X동대문엽기떡볶이 젤리"
     }
    ]
   },
@@ -327,6 +333,102 @@
      "credit": "Jell-O 공식 홈페이지",
      "src": "https://www.jell-o.com/",
      "title": "젤로 제품"
+    }
+   ]
+  },
+  {
+   "name": "GS25 메롱바 (녹으면 젤리가 되는 아이스크림)",
+   "dir": "gs25",
+   "type": "manual",
+   "addr": "트렌드 · 얼먹·젤리 식감 아이스 (2025년 출시, 누적 500만 개)",
+   "color": "#555",
+   "dl_title": "GS25 메롱바",
+   "urls": [
+    {
+     "url": "https://cdnweb01.wikitree.co.kr/webdata/editor/202509/26/img_20250926080255_592a79ba.webp",
+     "credit": "GS25 제공",
+     "src": "https://www.wikitree.co.kr/articles/1084314",
+     "title": "GS25 메롱바"
+    },
+    {
+     "url": "https://cdnweb01.wikitree.co.kr/webdata/editor/202511/13/img_20251113091934_3c578828.webp",
+     "credit": "GS25 제공",
+     "src": "https://www.wikitree.co.kr/articles/1094589",
+     "title": "GS25 메롱바 딸기메롱바"
+    }
+   ]
+  },
+  {
+   "name": "영국 엔젤딜라이트 버블 젤리",
+   "dir": "angeldelight",
+   "type": "manual",
+   "addr": "트렌드 · 영국 젤리 부활 (프리미어푸즈, 2025.9 출시)",
+   "color": "#555",
+   "dl_title": "엔젤딜라이트 버블 젤리",
+   "urls": [
+    {
+     "url": "https://www.premierfoods.co.uk/wp-content/uploads/2025/11/725323-V05_AngelDelight_StrawBubbleJelly_Sleeve_ID-2.jpg",
+     "credit": "Premier Foods 제공",
+     "src": "https://www.premierfoods.co.uk/news/angel-delight-launches-a-playful-twist-on-classic-jelly-inspired-by-bubble-tea/",
+     "title": "엔젤딜라이트 버블 젤리"
+    }
+   ]
+  },
+  {
+   "name": "젤라틴·한천·곤약 & 젤리 문화 (자유 라이선스)",
+   "dir": "commons",
+   "type": "manual",
+   "addr": "설명 컷 · 위키미디어 공용, 라이선스 표기 필수(CC BY-SA는 저작자·라이선스 명시)",
+   "color": "#2e7d32",
+   "dl_title": "젤리",
+   "urls": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Agar-agar.jpg",
+     "credit": "Wikimedia Commons Unkky (CC BY-SA 3.0)",
+     "src": "https://commons.wikimedia.org/wiki/File:Agar-agar.jpg",
+     "title": "한천 가루"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Copper_moulds.jpg",
+     "credit": "Wikimedia Commons Balise42 (CC BY-SA 4.0)",
+     "src": "https://commons.wikimedia.org/wiki/File:Copper_moulds.jpg",
+     "title": "빈티지 구리 젤리 틀"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/ELDERFLOWER_PANNA_COTTA_-_The_Meeting_Place_2025-06-28.jpg/3840px-ELDERFLOWER_PANNA_COTTA_-_The_Meeting_Place_2025-06-28.jpg",
+     "credit": "Wikimedia Commons Andy Li (CC0)",
+     "src": "https://commons.wikimedia.org/wiki/File:ELDERFLOWER_PANNA_COTTA_-_The_Meeting_Place_2025-06-28.jpg",
+     "title": "판나코타"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jelly_Dessert_Shaped_in_Bundt_Pan.jpg/3840px-Jelly_Dessert_Shaped_in_Bundt_Pan.jpg",
+     "credit": "Wikimedia Commons SutKartonu (CC0)",
+     "src": "https://commons.wikimedia.org/wiki/File:Jelly_Dessert_Shaped_in_Bundt_Pan.jpg",
+     "title": "젤라틴 젤리"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jelly_moulds_Petworth.jpg/3840px-Jelly_moulds_Petworth.jpg",
+     "credit": "Wikimedia Commons Martinvl (CC BY-SA 4.0)",
+     "src": "https://commons.wikimedia.org/wiki/File:Jelly_moulds_Petworth.jpg",
+     "title": "빈티지 젤리 틀(영국 펫워스 하우스)"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Konnyaku_001.jpg",
+     "credit": "Wikimedia Commons Ocdp (CC0)",
+     "src": "https://commons.wikimedia.org/wiki/File:Konnyaku_001.jpg",
+     "title": "곤약"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Youkan_001.jpg/3840px-Youkan_001.jpg",
+     "credit": "Wikimedia Commons Ocdp (CC0)",
+     "src": "https://commons.wikimedia.org/wiki/File:Youkan_001.jpg",
+     "title": "양갱(한천)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Nikogori_%28lightly_cooked_Unagi_encased_in_a_cube_of_natural_jelly_that_emerged_from_the_fish_bones%29.jpg/3840px-Nikogori_%28lightly_cooked_Unagi_encased_in_a_cube_of_natural_jelly_that_emerged_from_the_fish_bones%29.jpg",
+     "credit": "Wikimedia Commons Zheng Zhou (CC BY-SA 4.0)",
+     "src": "https://commons.wikimedia.org/wiki/File:Nikogori_(lightly_cooked_Unagi_encased_in_a_cube_of_natural_jelly_that_emerged_from_the_fish_bones).jpg",
+     "title": "육수 젤리(니코고리)"
     }
    ]
   }
